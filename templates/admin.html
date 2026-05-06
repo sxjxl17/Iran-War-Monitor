@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    background: #0b0f14;
+    color: white;
+    font-family: 'Sora', sans-serif;
+    padding: 40px;
+}
+
+h2 {
+    margin-top: 40px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    background: #161b22;
+    border: 1px solid #333;
+    color: white;
+}
+
+button {
+    padding: 10px 20px;
+    background: #ff3c3c;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Admin Panel</h1>
+
+<!-- TOP EVENT FORM -->
+<h2>Add Top Event</h2>
+<form method="POST">
+    <input name="event_title" placeholder="Title" required>
+    <textarea name="event_desc" placeholder="Description" required></textarea>
+    <input name="event_source" placeholder="Source">
+    <input name="event_url" placeholder="URL">
+    <button type="submit">Add Event</button>
+</form>
+
+<!-- FORECAST FORM -->
+<h2>Add Forecast</h2>
+<form method="POST">
+    <textarea name="forecast_text" placeholder="Forecast" required></textarea>
+    <input name="forecast_prob" placeholder="Probability (e.g. 60%)">
+    <button type="submit">Add Forecast</button>
+</form>
+
+</body>
+</html>

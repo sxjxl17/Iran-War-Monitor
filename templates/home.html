@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SAFFRON STRATEGIC SYSTEMS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Sora', sans-serif;
+    color: white;
+    background: black;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND */
+.bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("/static/map.jpg") no-repeat center/cover;
+    filter: blur(0px) brightness(0.6);
+    z-index: -2;
+}
+
+/* DARK OVERLAY */
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(255,0,0,0.15), rgba(0,0,0,0.9));
+    z-index: -1;
+}
+
+/* HEADER */
+.header {
+    position: fixed;
+    top: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 34px;
+    font-weight: 600;
+}
+
+.header p {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    margin-top: 180px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.2;
+}
+
+/* BUTTONS */
+.buttons {
+    margin-top: 40px;
+}
+
+.btn {
+    margin: 10px;
+    padding: 12px 26px;
+    border-radius: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: rgba(255,0,0,0.3);
+    box-shadow: 0 0 20px red;
+}
+
+/* GLASS CARDS */
+.section {
+    margin: 100px auto;
+    width: 85%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    flex: 1;
+    padding: 25px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+<div class="overlay"></div>
+
+<!-- HEADER -->
+<div class="header">
+    <h1>Saffron Strategic Systems ©</h1>
+    <p>- A prototype by Saffron SS</p>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h2>Real Time OSINT & Analysis</h2>
+
+    <div class="buttons">
+        <a href="/west-asia"><button class="btn">West Asia</button></a>
+        <a href="/coming-soon"><button class="btn">EUROPE</button></a>
+        <a href="/coming-soon"><button class="btn">AMERICA</button></a>
+        <a href="/coming-soon"><button class="btn">INDIA</button></a>
+        <a href="/coming-soon"><button class="btn">ASIA PACIFIC</button></a>
+    </div>
+</div>
+
+<!-- DATA CARDS -->
+<div class="section">
+
+    <div class="card">
+        <h3>Live Updates</h3>
+        <p>Real-time geopolitical intelligence feed from multiple sources.</p>
+    </div>
+
+    <div class="card">
+        <h3>Top Events</h3>
+        <p>Manually curated high-impact developments with verified sources.</p>
+    </div>
+
+    <div class="card">
+        <h3>Future Forecasts</h3>
+        <p>Analysis-driven projections based on data trends and signals.</p>
+    </div>
+
+</div>
+
+</body>
+</html>
